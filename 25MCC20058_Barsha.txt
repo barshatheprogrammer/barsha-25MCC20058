@@ -1,1 +1,2 @@
-This is my Git practical file. 
+This is my Practical 1.2 file.
+This change was made in UID branch.
